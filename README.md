@@ -1,5 +1,7 @@
 # Claude Vision — Video Analyzer Skill
 
+Join 550+ Performance Marketing Teams Inside SCALE AI: https://www.skool.com/scale-ai/about
+
 Give Claude Code the ability to "watch" videos.
 
 This is a Claude Code skill that routes any video file through Google's Gemini API (which has native video understanding) and returns a structured markdown report — top-level summary, scene-by-scene breakdown with timestamps, audio transcript, visual details, and key moments. Works on screen recordings, UGC ads, tutorials, demos, meeting recordings — anything Gemini can ingest.
